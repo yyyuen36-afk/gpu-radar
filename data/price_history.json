@@ -1,4 +1,5 @@
 {
-  "last_test_hk_time": "2026-12-01 22:24:18",
-  "status": "ok"
+  "initialized": true,
+  "hk_baseline": {},
+  "alerted_deals": {}
 }
